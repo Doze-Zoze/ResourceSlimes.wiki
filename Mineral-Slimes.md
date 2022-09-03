@@ -1,6 +1,4 @@
-Mineral slimes are the default variety of slimes found in your world. They spawn in the cavern layer and drop their respective gel. If there is a peace candle, they will not spawn and will be replaced with Material Slimes.
-
-Slime Candle will increase spawn weight by 10x
+Mineral slimes are the default variety of slimes found in your world. They spawn in the cavern layer and drop their respective gel. A Slime Candle or a Mineral Candle will drastically improve spawn rates.
 
 Mineral Slimes:
 
