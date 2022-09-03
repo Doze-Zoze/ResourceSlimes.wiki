@@ -4,7 +4,7 @@ Slime Candle will increase spawn weight by 10x
 
 |Slime|Resource|
 |----|----|
-| Terracotta | Dirt, Stone, Mud, Clay, Sand, Marble, Granite, Ash, Silt, Desert Fossil|
+|[Terracotta Slime](https://github.com/Doze-Zoze/ResourceSlimes/wiki/Terracotta-Slime)| Dirt, Stone, Mud, Clay, Sand, Marble, Granite, Ash, Silt, Desert Fossil|
 |Crystal|All gems, Crystal Shards, Sea Prism (Calamity)|
 |Living Wood|Wood, Acorns, Sunflower|
 |Nettle|Plant seeds, Mushrooms, Glowing Mushrooms, Vine, Jungle Rose, Jungle Spores, Biome Seeds|
