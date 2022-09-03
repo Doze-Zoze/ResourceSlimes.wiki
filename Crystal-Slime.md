@@ -9,9 +9,9 @@ Crystal Gel ![](https://github.com/Doze-Zoze/ResourceSlimes/blob/main/Content/It
 |Amethyst|5|In Gem Cave|
 |Topaz|25|In Gem Cave|
 |Sapphire|25|In Gem Cave|
-|Ruby|25|In Gem Cave|
 |Emerald|25|In Gem Cave|
+|Ruby|25|In Gem Cave|
 |Diamond|25|In Gem Cave|
 |Amber|25|In Gem Cave|
 |Crystal Shard|25|In Hardmode|
-|Sea Prism Shard (Calamity)|5|(Calamity) Desert Scourge Defeated|
+|Prism Shard (Calamity)|5|(Calamity) Desert Scourge Defeated|
