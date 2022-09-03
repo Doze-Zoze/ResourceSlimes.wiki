@@ -1,6 +1,4 @@
-Material slimes are a unique variety of slimes found in your world. They spawn only under the effects of a peace candle, while in the Surface layer or under the effects of a slime candle.
-
-Slime Candle will increase spawn weight by 10x
+Material slimes are a unique variety of slimes found in your world. They spawn on the Surface and drop their respective gels. A Slime Candle or Material Candle will drastically improve spawn rates.
 
 |Slime|Resource|
 |----|----|
