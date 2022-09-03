@@ -10,5 +10,5 @@ Mineral Slimes:
 |Cosmic Slime|At Night|
 |Hellfire Slime|Beaten Eater of Worlds or Brain of Cthulhu|
 |Mythical Ore Slime |Beaten Wall of Flesh|
-|Alloy Slime (Calamity)|Beaten Cryogen, Plantera, or Golem|
+|Alloy Slime (Calamity)|Beaten Cryogen, Plantera, Golem, or Ravager|
 |Auric Slime (Calamity)|Beaten Jungle Dragon, Yharon|
