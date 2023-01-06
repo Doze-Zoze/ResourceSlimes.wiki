@@ -1,2 +1,7 @@
-* [Mineral Slime](https://github.com/Doze-Zoze/ResourceSlimes/wiki/Mineral-Slime)
-* [Material Slime](https://github.com/Doze-Zoze/ResourceSlimes/wiki/Material-Slime)
+* [[Mineral Slime]]
+* [[Mineral Gel]]
+
+* [[Material Slime]]
+* [[Material Gel]]
+
+* [[Mod Compatibility]]
