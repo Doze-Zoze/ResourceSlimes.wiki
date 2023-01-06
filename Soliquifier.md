@@ -1,0 +1,1 @@
+The Soliquifier is a special crafting station used to bypass location requirements for crafting with Mineral or Material Gels. It does not bypass progression restrictions, and only gets half the amount of items as a Solidifier would.
